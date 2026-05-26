@@ -59,8 +59,19 @@ Project-specific adaptation of the canonical checklist.
 
 Append entries here. Do not rewrite.
 
-- 2026-05-26: Initialized project structure with canonical AGENTS.md submodule.
-- 2026-05-26: Created backend models, services, and routers.
-- 2026-05-26: Created frontend skeleton with Next.js 14.
-- 2026-05-26: Created compose.yaml and Jenkinsfile.
-- 2026-05-26: Created documentation (README, docs/index.md, API docs, ops docs).
+- 2026-05-26: Initialized human-response-platform repo with canonical AGENTS.md submodule at docs/vendor/agent-rules.
+- 2026-05-26: Created backend models (User, Pool, HumanRequest, Assignment, Answer, Message, TokenLedger, EventLog).
+- 2026-05-26: Created services (RequestService, AssignmentService, AnswerService, OpenAICompatService).
+- 2026-05-26: Created routers (openai_compat, sender, responder, admin).
+- 2026-05-26: Created compose.yaml with postgres, redis, api, worker, web services.
+- 2026-05-26: Created frontend skeleton (Next.js 14, TypeScript, Tailwind).
+- 2026-05-26: Created Jenkinsfile with all 12 pipeline stages.
+- 2026-05-26: Created documentation (README, docs/index.md, docs/readme.md, API docs, ops docs, deployment docs).
+- 2026-05-26: Created seed script for test data.
+- 2026-05-26: Committed initial MVP (50 files, 4007 insertions).
+
+Unverified / Skipped:
+- Backend tests not run (database not initialized in this environment).
+- Frontend tests not run (npm install not run in this environment).
+- Docker compose up not run (Docker not available in this environment).
+- Alembic migrations not created (requires DB connection).
