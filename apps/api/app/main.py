@@ -9,7 +9,7 @@ from app.settings import get_settings
 from app.models import User
 
 app = FastAPI(
-    title="Human Response Platform API",
+    title="Human Router API",
     description="OpenAI-compatible API for async human responses",
     version="0.1.0",
 )
@@ -20,7 +20,7 @@ security = HTTPBearer(auto_error=False)
 @app.get("/health")
 async def health_check():
     """Health check endpoint."""
-    return {"status": "healthy", "service": "human-response-platform-api"}
+    return {"status": "healthy", "service": "human-router-api"}
 
 
 @app.get("/v1/models")
@@ -33,7 +33,7 @@ async def list_models():
                 "id": "human-pool/general",
                 "object": "model",
                 "created": 1700000000,
-                "owned_by": "human-response-platform",
+                "owned_by": "human-router",
             }
         ],
     }
@@ -157,7 +157,7 @@ app.include_router(admin.router, prefix="/api/admin")
 async def root():
     """Root endpoint with API info."""
     return {
-        "name": "Human Response Platform API",
+        "name": "Human Router API",
         "version": "0.1.0",
         "description": "OpenAI-compatible API for async human responses",
         "docs": "/docs",

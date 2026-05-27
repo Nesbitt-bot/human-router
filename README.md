@@ -1,4 +1,4 @@
-# Human Response Platform
+# Human Router
 
 An OpenAI-compatible, asynchronous human response system where senders submit requests and get immediate placeholder responses, with real human responders answering asynchronously.
 

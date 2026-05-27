@@ -1,4 +1,4 @@
-# Human Response Platform - Project Summary
+# Human Router - Project Summary
 
 ## What It Does
 
@@ -26,7 +26,7 @@ This platform allows senders to submit questions and get responses from human re
 ```bash
 # 1. Clone and setup submodules
 git clone <repo>
-cd human-response-platform
+cd human-router
 git submodule update --init --recursive
 
 # 2. Copy environment file

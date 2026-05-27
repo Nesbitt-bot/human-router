@@ -1,4 +1,4 @@
-# LLM_CHECK.md — Human Response Platform
+# LLM_CHECK.md — Human Router
 
 Project-specific adaptation of the canonical checklist.
 

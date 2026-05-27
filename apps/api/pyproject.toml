@@ -1,7 +1,7 @@
 [project]
-name = "human-response-platform-api"
+name = "human-router-api"
 version = "0.1.0"
-description = "Human Response Platform - OpenAI-compatible async human response API"
+description = "Human Router - OpenAI-compatible async human response API"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",

@@ -1,10 +1,10 @@
 # Docs Index
 
-This document describes the Human Response Platform architecture and design decisions.
+This document describes the Human Router architecture and design decisions.
 
 ## Overview
 
-The Human Response Platform provides an OpenAI-compatible API that substitutes human responders for AI models. Key design decisions:
+The Human Router provides an OpenAI-compatible API that substitutes human responders for AI models. Key design decisions:
 
 ### Why Async, Not Streaming?
 

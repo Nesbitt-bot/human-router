@@ -1,4 +1,4 @@
-"""Core domain models for the Human Response Platform."""
+"""Core domain models for the Human Router."""
 
 from datetime import datetime, timedelta
 from enum import Enum
